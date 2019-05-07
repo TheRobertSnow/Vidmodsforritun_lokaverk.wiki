@@ -12,5 +12,12 @@ tæki voru notuð, hvað var gert og hver útkoman er.
 ### Hugmyndavinna
 Lagðar vour framm tvær hugmyndir. Önnur var að búa til hanska sem hægt væri að nota á einhvern hátt í 3D forriti. Þá væri hanskinn notaður til að stjórna 3D hendi inni í forriti sem væri búið til í Unity.
 Hin hugmyndin var að búa til einhvers konar öryggis myndavél sem að aflæsir hurð þegar hún sér rétta andlitið.
-Valið var að gera öryggis myndavélina og gerðar voru nokkrar breytingar. 
+Valið var að gera öryggis myndavélina og gerðar voru nokkrar breytingar. Í staðinn fyrir að nota hurð var ákveðið að nota kassa sem væri læst og aflæst. Tengd við kassann væru LED strýpur sem gæfu frá sér mismunandi ljós eftir því hvort kassinn er læst eða ekki.
+![Teikning af kassa](https://scontent-arn2-1.xx.fbcdn.net/v/t1.15752-9/s2048x2048/54257718_333606560602634_3607425735800651776_n.jpg?_nc_cat=106&_nc_ht=scontent-arn2-1.xx&oh=d225bc2da082f52b82c3329553cb5d2f&oe=5D31A164)
+Skoðað var að setja upp myndavéla stand sem myndi halda utanum alla tölvuhluti en svo var ákveðið að koma því fyrir í kassanum sjálfum.
+### Íhlutir
+**Hlutir sem notaðir voru í verkefninu:**
+* Raspberry Pi 3 Model B v1.2
+* 16GB SD kort
+* 1080p Logitech vefmyndavél
 ## Conclusion
